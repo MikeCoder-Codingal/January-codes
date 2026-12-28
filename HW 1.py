@@ -1,0 +1,6 @@
+print("6:15 wake up")
+print("6:15-6:30 shower")
+print("6:30-6:45 change into uniform")
+print("6:45-7:00 clean my room")
+print("7:00 Breakfast")
+print("My morning routine is",30 + 15, "minutes" )
